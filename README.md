@@ -45,7 +45,7 @@ peel, për medium dhe hard) → validim + konsolidim → `verify_hard_bound.py`.
 
 ## Pikëzimi zyrtar (combine_scores, i llogaritur me validate.py)
 
-| Instanca | Zgjidhje | 18 nëntor | 3 dhjetor | Ndryshimi |
+| Instanca | Zgjidhje | 1 | 2 | Ndryshimi |
 |---|---|---|---|---|
 | easy | 16 | −1 829 847 | −1 829 883 | +0.002% |
 | medium | 276 | −1 665 455 | −1 696 720 | +1.88% |
